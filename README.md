@@ -4,8 +4,7 @@
   <a href="#run-it">Run the demo</a> &nbsp;·&nbsp;
   <a href="SPEC.md">Protocol</a> &nbsp;·&nbsp;
   <a href="WCTX.md">wCTX &amp; CTX holders</a> &nbsp;·&nbsp;
-  <a href="wctx-vector.json">Signed example</a> &nbsp;·&nbsp;
-  <a href="README.ru.md">Русский</a>
+  <a href="wctx-vector.json">Signed example</a>
 </p>
 
 # Pay for what changed.
@@ -58,7 +57,7 @@ The simulator spins up a loopback HTTP gateway, generates temporary Ed25519 keys
 | `node demo.mjs --json` | Full run, integer micro-wCTX balances |
 | `node demo.mjs --vector` | Three signed exchanges and a distribution statement with fresh test keys |
 | `node --test demo.test.mjs` | Check the published examples and the original demo |
-| `node demo.mjs --legacy` | Original PAYNET Change 0.1 scenario in uTEST |
+| `node demo.mjs --legacy` | [Original PAYNET Change 0.1 scenario](LEGACY.md) in uTEST |
 
 ## One signed order, three limits
 

@@ -1,6 +1,6 @@
 # How wCTX fees reach CTX holders
 
-[Overview](README.md) · [Wire format](SPEC.md) · [Run the simulation](demo.mjs) · [Русский](README.ru.md)
+[Overview](README.md) · [Wire format](SPEC.md) · [Run the simulation](demo.mjs)
 
 **Proposal.** CTX holders would receive a share of the protocol fee from every paid observation. Crytex PayNet demonstrates this rule in a local accounting system with fictional holdings. This document describes the experiment. No live distribution, token sale or claim on future revenue is offered.
 

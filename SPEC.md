@@ -1,6 +1,6 @@
 # Crytex PayNet · change-based micropayment protocol
 
-[Overview](README.md) · [wCTX accounting](WCTX.md) · [Русский](SPEC.ru.md)
+[Overview](README.md) · [wCTX accounting](WCTX.md) · [Base profile](LEGACY.md)
 
 **Experimental draft.** PAYNET Change 0.1 defines the base exchange. The wCTX profile adds two signed tariff fields, two receipt fields and a closing statement. The two profiles share transport and signature formats. A client must reject an unknown profile. This is a separate application protocol with no x402 settlement adapter.
 
